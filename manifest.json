@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode 提交通过提示音",
+  "version": "1.3.0",
+  "description": "当 LeetCode 题目提交后显示「通过 / Accepted」时自动播放提示音，支持音量调节、开关与自定义音频（MP3 / MP4）。",
+  "permissions": ["offscreen", "storage", "unlimitedStorage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LeetCode 提交通过提示音"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/*",
+        "https://leetcode.cn/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["accepted.mp3"],
+      "matches": [
+        "https://leetcode.com/*",
+        "https://leetcode.cn/*"
+      ]
+    }
+  ]
+}

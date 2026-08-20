@@ -1,0 +1,24 @@
+# 音频/视频文件（版权原因不随仓库分发；请自备 accepted.mp3 或使用自定义音频功能）
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.ogg
+*.flac
+*.aac
+*.webm
+*.oga
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+
+# 本地工具（GitHub MCP 服务器等，不随仓库分发）
+.tools/
+.npm-cache/
+download-ghmcp.js
